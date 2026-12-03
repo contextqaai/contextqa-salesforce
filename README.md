@@ -6,6 +6,12 @@ A community initiative by [ContextQA](https://contextqa.com/) for Salesforce adm
 
 **[Explore Salesforce testing with ContextQA](https://contextqa.com/solutions/salesforce-testing/?utm_source=github&utm_medium=community&utm_campaign=salesforce_testing_initiative&utm_content=initiative_solution)** · **[Contribute a scenario](CONTRIBUTING.md)** · **[Invite your community](COMMUNITY.md)**
 
+## Preparing for a release?
+
+**[Book a Salesforce Release Readiness Review](https://contextqa.com/salesforce-release-testing/)** for one business process in your sandbox: an impact review, UI/API tests and evidence your team can keep. This is separate from the free community examples.
+
+For a self-guided start, use the [seasonal readiness guide](https://learning.contextqa.com/packaged-application-testing/salesforce-testing/seasonal-release-readiness) and the [SX360 community evidence register](https://github.com/contextqa-salesforce/sx360). The register organizes reviewed changes, owners and evidence gaps; it does not scan your org or execute tests.
+
 ## Choose your starting point
 
 | Resource | What you can work on | Environment and evidence |
